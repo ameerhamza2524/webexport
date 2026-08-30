@@ -66,7 +66,7 @@ export default function Navbar() {
       <nav
         className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
           isScrolled
-            ? "bg-[#0c1222]/95 backdrop-blur-md shadow-lg shadow-black/10 border-b border-white/5"
+            ? "bg-[#0B1220]/95 backdrop-blur-md shadow-lg shadow-black/10 border-b border-white/5"
             : "bg-transparent"
         }`}
         role="navigation"
@@ -196,7 +196,7 @@ export default function Navbar() {
               animate={{ x: 0 }}
               exit={{ x: "100%" }}
               transition={{ type: "spring", damping: 25, stiffness: 200 }}
-              className="fixed top-0 right-0 bottom-0 z-50 w-80 max-w-[85vw] bg-[#0c1222] border-l border-white/10 shadow-2xl lg:hidden overflow-y-auto"
+              className="fixed top-0 right-0 bottom-0 z-50 w-80 max-w-[85vw] bg-[#0B1220] border-l border-white/10 shadow-2xl lg:hidden overflow-y-auto"
               role="dialog"
               aria-modal="true"
               aria-label="Mobile navigation"

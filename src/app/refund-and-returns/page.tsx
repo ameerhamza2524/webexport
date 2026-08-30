@@ -9,7 +9,7 @@ export default function RefundAndReturnsPage() {
   return (
     <>
       {/* Hero Section */}
-      <section className="relative overflow-hidden bg-[#0c1222] pt-16 pb-20 sm:pt-24 sm:pb-28">
+      <section className="relative overflow-hidden bg-[#0B1220] pt-16 pb-20 sm:pt-24 sm:pb-28">
         <div className="absolute inset-0 bg-gradient-to-br from-blue-600/20 via-transparent to-indigo-600/20" />
         <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] h-[600px] bg-blue-500/10 rounded-full blur-3xl" />
 

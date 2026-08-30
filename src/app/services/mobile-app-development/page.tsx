@@ -63,7 +63,7 @@ const relatedServices = [
 export default function MobileAppDevelopmentPage() {
   return (
     <div className="min-h-screen bg-background">
-      <div className="container mx-auto px-4 pt-4 pb-4">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-6 pb-4">
         <nav className="flex items-center gap-2 text-sm text-gray-500">
           <Link href="/" className="hover:text-primary transition-colors">Home</Link>
           <ChevronRight className="h-4 w-4" />
@@ -73,18 +73,19 @@ export default function MobileAppDevelopmentPage() {
         </nav>
       </div>
 
-      <section className="relative bg-gradient-to-b from-primary/5 to-background py-20 md:py-28">
-        <div className="container mx-auto px-4">
+      <section className="relative overflow-hidden bg-[#0B1220] py-20 md:py-28">
+        <div className="absolute inset-0 bg-gradient-to-br from-blue-600/20 via-transparent to-indigo-600/20" />
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <AnimateIn>
             <div className="max-w-3xl">
-              <div className="mb-6 inline-flex items-center gap-2 rounded-full bg-primary/10 px-4 py-2 text-sm text-primary">
+              <div className="mb-6 inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-2 text-sm text-blue-400">
                 <Smartphone className="h-4 w-4" />
                 Mobile Apps
               </div>
-              <h1 className="font-display text-4xl font-bold tracking-tight text-gray-900 md:text-5xl lg:text-6xl">
+              <h1 className="text-4xl font-bold tracking-tight text-white sm:text-5xl lg:text-6xl">
                 Mobile App Development
               </h1>
-              <p className="mt-6 text-lg text-gray-600 md:text-xl">
+              <p className="mt-6 text-lg text-gray-300 md:text-xl">
                 Native and cross-platform mobile applications
               </p>
             </div>
