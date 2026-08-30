@@ -17,10 +17,6 @@
   --font-sans: var(--font-inter), system-ui, -apple-system, sans-serif;
 }
 
-html {
-  scroll-behavior: smooth;
-}
-
 body {
   background: #FFFFFF;
   color: #1B1F4B;
