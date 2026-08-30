@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { ChevronRight, Server, Globe, Shield, HardDrive, Headphones, ArrowRight, CheckCircle } from "lucide-react";
+import { ChevronRight, Server, Globe, Shield, Wifi, HardDrive, Headphones, ArrowRight, CheckCircle } from "lucide-react";
 import AnimateIn from "@/components/AnimateIn";
 import SectionHeading from "@/components/SectionHeading";
 import CTASection from "@/components/CTASection";
@@ -28,7 +28,7 @@ const features = [
     description: "Industry-standard encryption to protect your visitors' data and boost your search engine rankings.",
   },
   {
-    icon: Globe,
+    icon: Wifi,
     title: "Domain Registration",
     description: "Secure your perfect domain name with easy management and competitive renewal rates.",
   },

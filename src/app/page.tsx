@@ -41,7 +41,7 @@ const services = [
     title: "Graphic Designing",
     description:
       "Creative visual solutions that communicate your brand message effectively and leave a lasting impression.",
-    href: "/services/graphic-designing",
+    href: "/services/graphic-design",
   },
   {
     number: "02",
@@ -49,7 +49,7 @@ const services = [
     title: "Logo Designing",
     description:
       "Custom logo designs that capture your brand identity and set you apart from the competition.",
-    href: "/services/logo-designing",
+    href: "/services/graphic-design",
   },
   {
     number: "03",
@@ -57,7 +57,7 @@ const services = [
     title: "Web Design & Development",
     description:
       "Modern, responsive websites built with cutting-edge technologies to drive engagement and conversions.",
-    href: "/services/web-design-development",
+    href: "/services/web-development",
   },
   {
     number: "04",
@@ -65,7 +65,7 @@ const services = [
     title: "E-commerce Web Development",
     description:
       "Full-featured online stores with seamless checkout experiences and inventory management.",
-    href: "/services/ecommerce-development",
+    href: "/services/ecommerce",
   },
   {
     number: "05",
@@ -73,7 +73,7 @@ const services = [
     title: "Social Media Marketing",
     description:
       "Strategic social media campaigns that build communities and generate measurable results.",
-    href: "/services/social-media-marketing",
+    href: "/services/digital-marketing",
   },
   {
     number: "06",

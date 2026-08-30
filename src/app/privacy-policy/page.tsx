@@ -152,10 +152,10 @@ export default function PrivacyPolicyPage() {
                   If you have any questions about this Privacy Policy, please
                   contact us at{" "}
                   <a
-                    href="mailto:info@webexperts.pk"
+                    href="mailto:info@webexperts.com.pk"
                     className="text-blue-600 hover:text-blue-700 font-medium"
                   >
-                    info@webexperts.pk
+                    info@webexperts.com.pk
                   </a>{" "}
                   or reach out through our{" "}
                   <a

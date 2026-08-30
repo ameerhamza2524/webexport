@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { ChevronRight, ShoppingCart, CreditCard, Package, BarChart3, Smartphone, Settings, ArrowRight, CheckCircle } from "lucide-react";
+import { ChevronRight, ShoppingCart, CreditCard, Package, BarChart3, TrendingUp, Smartphone, Settings, ArrowRight, CheckCircle } from "lucide-react";
 import AnimateIn from "@/components/AnimateIn";
 import SectionHeading from "@/components/SectionHeading";
 import CTASection from "@/components/CTASection";
@@ -28,7 +28,7 @@ const features = [
     description: "Streamlined order management from checkout to fulfillment with automated notifications.",
   },
   {
-    icon: BarChart3,
+    icon: TrendingUp,
     title: "Analytics Dashboard",
     description: "Comprehensive sales analytics and reporting to make data-driven business decisions.",
   },

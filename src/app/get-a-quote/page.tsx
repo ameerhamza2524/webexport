@@ -248,7 +248,7 @@ export default function GetAQuotePage() {
                       value={step1.phone}
                       onChange={handleStep1Change}
                       className="w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-gray-900 transition-colors focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20 dark:border-gray-700 dark:bg-gray-800 dark:text-white"
-                      placeholder="+92 300 1234567"
+                      placeholder="+92-317-298-8586"
                     />
                     {errors.phone && <p className="mt-1 text-sm text-red-500">{errors.phone}</p>}
                   </div>

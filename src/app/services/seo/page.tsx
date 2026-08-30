@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { ChevronRight, Search, Globe, FileText, MapPin, PenTool, BarChart3, ArrowRight, CheckCircle } from "lucide-react";
+import { ChevronRight, Search, Globe, FileText, MapPin, PenTool, Link2, BarChart3, ArrowRight, CheckCircle } from "lucide-react";
 import AnimateIn from "@/components/AnimateIn";
 import SectionHeading from "@/components/SectionHeading";
 import CTASection from "@/components/CTASection";
@@ -28,7 +28,7 @@ const features = [
     description: "Google Business Profile optimization, local citations, and review management to dominate local search results.",
   },
   {
-    icon: PenTool,
+    icon: Link2,
     title: "Content Strategy",
     description: "Keyword research-driven content planning that targets the terms your customers are actually searching for.",
   },

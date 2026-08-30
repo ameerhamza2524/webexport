@@ -1,17 +1,13 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Inter } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+const inter = Inter({
+  variable: "--font-inter",
   subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
+  display: "swap",
 });
 
 export const metadata: Metadata = {
@@ -36,7 +32,7 @@ export const metadata: Metadata = {
     title: "WebExperts - Premium Digital Agency",
     description:
       "We build digital experiences that grow your business. Professional web development, design, and marketing solutions.",
-    url: "https://webexperts.pk",
+    url: "https://webexperts.com.pk",
     siteName: "WebExperts",
     locale: "en_US",
     type: "website",
@@ -49,11 +45,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html
-      lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-    >
-      <body className="min-h-screen flex flex-col">
+    <html lang="en" className={`${inter.variable} antialiased`}>
+      <body className="min-h-screen flex flex-col font-sans">
         <Navbar />
         <main className="flex-1 pt-16">{children}</main>
         <Footer />

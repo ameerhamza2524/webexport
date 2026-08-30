@@ -17,8 +17,9 @@ const services = [
 ];
 
 const contactInfo = [
-  { icon: Phone, label: "Phone", value: "+92 300 1234567", href: "tel:+923001234567" },
-  { icon: Mail, label: "Email", value: "info@webexperts.pk", href: "mailto:info@webexperts.pk" },
+  { icon: Phone, label: "Phone", value: "+92-317-298-8586", href: "tel:+923172988586" },
+  { icon: Phone, label: "Phone 2", value: "+92-331-217-6504", href: "tel:+923312176504" },
+  { icon: Mail, label: "Email", value: "info@webexperts.com.pk", href: "mailto:info@webexperts.com.pk" },
   { icon: MapPin, label: "Address", value: "Islamabad, Pakistan", href: null },
   { icon: Clock, label: "Business Hours", value: "Mon-Sat 9AM-6PM", href: null },
 ];
@@ -169,7 +170,7 @@ export default function ContactPage() {
                         value={form.phone}
                         onChange={handleChange}
                         className="w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-gray-900 transition-colors focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20 dark:border-gray-700 dark:bg-gray-800 dark:text-white"
-                        placeholder="+92 300 1234567"
+                        placeholder="+92-317-298-8586"
                       />
                       {errors.phone && <p className="mt-1 text-sm text-red-500">{errors.phone}</p>}
                     </div>
@@ -269,13 +270,21 @@ export default function ContactPage() {
             <div className="text-center">
               <p className="mb-4 text-sm font-medium text-gray-500 dark:text-gray-400">Follow Us</p>
               <div className="flex items-center justify-center gap-4">
-                {["Facebook", "Twitter", "Instagram", "LinkedIn"].map((platform) => (
+                {[
+                  { name: "Facebook", href: "https://facebook.com/webexperts" },
+                  { name: "Instagram", href: "https://instagram.com/webexperts" },
+                  { name: "LinkedIn", href: "https://linkedin.com/company/webexperts" },
+                  { name: "Behance", href: "https://behance.net/webexperts" },
+                  { name: "Pinterest", href: "https://pinterest.com/webexperts" },
+                ].map((platform) => (
                   <a
-                    key={platform}
-                    href="#"
+                    key={platform.name}
+                    href={platform.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="rounded-lg border border-gray-200 px-4 py-2 text-sm font-medium text-gray-600 transition-colors hover:border-blue-500 hover:text-blue-600 dark:border-gray-700 dark:text-gray-400 dark:hover:border-blue-500 dark:hover:text-blue-400"
                   >
-                    {platform}
+                    {platform.name}
                   </a>
                 ))}
               </div>

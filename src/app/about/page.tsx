@@ -43,29 +43,6 @@ const values = [
   },
 ];
 
-const team = [
-  {
-    name: "Ali Ahmed",
-    role: "CEO",
-    gradient: "from-blue-500 to-indigo-600",
-  },
-  {
-    name: "Sara Khan",
-    role: "Design Lead",
-    gradient: "from-blue-600 to-cyan-600",
-  },
-  {
-    name: "Ahmad Raza",
-    role: "Dev Lead",
-    gradient: "from-cyan-500 to-blue-600",
-  },
-  {
-    name: "Fatima Noor",
-    role: "Marketing Lead",
-    gradient: "from-blue-400 to-blue-600",
-  },
-];
-
 export default function AboutPage() {
   return (
     <>
@@ -226,34 +203,24 @@ export default function AboutPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <AnimateIn>
             <SectionHeading
-              title="Meet Our Team"
-              subtitle="The talented people behind WebExperts"
+              title="Our Expert Team"
+              subtitle="Passionate professionals dedicated to your success"
             />
           </AnimateIn>
 
-          <div className="mt-12 grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
-            {team.map((member, index) => (
-              <AnimateIn key={member.name} delay={index * 0.1}>
-                <div className="group text-center p-6 rounded-2xl bg-white border border-gray-100 shadow-sm hover:shadow-md transition-all duration-300">
-                  <div
-                    className={`w-28 h-28 mx-auto rounded-full bg-gradient-to-br ${member.gradient} flex items-center justify-center mb-5 group-hover:scale-105 transition-transform duration-300`}
-                  >
-                    <span className="text-3xl font-bold text-white">
-                      {member.name
-                        .split(" ")
-                        .map((n) => n[0])
-                        .join("")}
-                    </span>
-                  </div>
-                  <h3 className="text-lg font-bold text-gray-900">
-                    {member.name}
-                  </h3>
-                  <p className="mt-1 text-sm font-medium text-blue-600">
-                    {member.role}
-                  </p>
-                </div>
-              </AnimateIn>
-            ))}
+          <div className="mt-12 text-center">
+            <p className="max-w-2xl mx-auto text-gray-600 leading-relaxed text-lg">
+              Our team consists of skilled developers, creative designers, and
+              marketing experts who work together to deliver exceptional results.
+              Get in touch with us to learn more about the people behind
+              WebExperts.
+            </p>
+            <a
+              href="/contact"
+              className="mt-8 inline-flex items-center gap-2 rounded-lg bg-blue-600 px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-blue-700"
+            >
+              Contact Us
+            </a>
           </div>
         </div>
       </section>
