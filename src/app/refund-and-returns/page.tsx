@@ -27,7 +27,7 @@ export default function RefundAndReturnsPage() {
       </section>
 
       {/* Content */}
-      <section className="py-20 sm:py-28 bg-white">
+      <section className="py-20 sm:py-28 bg-[#F0F9F8]">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="space-y-16">
             {/* Refund Policy for Digital Services */}

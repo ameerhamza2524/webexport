@@ -73,8 +73,8 @@ export default function PortfolioContent() {
       : projects.filter((p) => p.category === activeCategory);
 
   return (
-    <div className="min-h-screen bg-background">
-      <section className="relative bg-gradient-to-b from-primary/5 to-background py-16 md:py-24">
+    <div className="min-h-screen bg-[#F0F9F8]">
+      <section className="relative bg-[#1B1F4B] py-16 md:py-24">
         <div className="container mx-auto px-4">
           <AnimateIn>
             <SectionHeading
@@ -96,7 +96,7 @@ export default function PortfolioContent() {
                   className={`rounded-full px-6 py-2.5 text-sm font-medium transition-all duration-300 ${
                     activeCategory === cat
                       ? "bg-gradient-to-r from-[#1FB6A6] to-[#189E92] text-white shadow-lg shadow-[#1FB6A6]/25"
-                      : "border border-gray-200 bg-white text-gray-600 hover:border-gray-900 hover:text-gray-900 dark:border-gray-700 dark:bg-gray-900 dark:text-gray-400 dark:hover:border-white dark:hover:text-white"
+                      : "border border-gray-200 bg-[#F0F9F8] text-gray-600 hover:border-gray-900 hover:text-gray-900"
                   }`}
                 >
                   {cat}
@@ -138,7 +138,7 @@ export default function PortfolioContent() {
 
           {filtered.length === 0 && (
             <div className="py-20 text-center">
-              <p className="text-lg text-gray-500 dark:text-gray-400">
+              <p className="text-lg text-gray-500">
                 No projects found in this category.
               </p>
             </div>

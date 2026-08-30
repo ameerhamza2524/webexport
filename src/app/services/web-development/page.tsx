@@ -75,7 +75,7 @@ export default function WebDevelopmentPage() {
       </div>
 
       <section className="relative overflow-hidden bg-[#1B1F4B] py-20 md:py-28">
-        <div className="absolute inset-0 bg-gradient-to-br from-[#1FB6A6]/20 via-transparent to-[#1B1F4B]/20" />
+        <div className="absolute inset-0 bg-gradient-to-br from-[#2CC5B5]/15 via-transparent to-[#1FB6A6]/10" />
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <AnimateIn>
             <div className="max-w-3xl">
@@ -94,7 +94,7 @@ export default function WebDevelopmentPage() {
         </div>
       </section>
 
-      <section className="py-16 md:py-24">
+      <section className="bg-[#F0F9F8] py-16 md:py-24">
         <div className="container mx-auto px-4">
           <div className="grid gap-12 lg:grid-cols-2">
             <AnimateIn>
@@ -121,7 +121,7 @@ export default function WebDevelopmentPage() {
         </div>
       </section>
 
-      <section className="bg-muted/30 py-16 md:py-24">
+      <section className="bg-[#F4F5F7] py-16 md:py-24">
         <div className="container mx-auto px-4">
           <AnimateIn>
             <SectionHeading

@@ -15,11 +15,11 @@ export default function TestimonialCard({
 }: TestimonialCardProps) {
   return (
     <div
-      className={`relative rounded-2xl border border-gray-200 bg-white p-8 hover:border-[#1FB6A6]/30 transition-colors ${className}`}
+      className={`relative rounded-2xl border border-gray-200 bg-[#F0F9F8] p-8 hover:border-[#1FB6A6]/30 transition-colors ${className}`}
     >
       <Quote className="mb-4 h-8 w-8 text-[#1FB6A6] opacity-50" />
 
-      <p className="mb-6 text-gray-700 leading-relaxed dark:text-gray-300">
+      <p className="mb-6 text-gray-700 leading-relaxed">
         &ldquo;{content}&rdquo;
       </p>
 
@@ -30,7 +30,7 @@ export default function TestimonialCard({
         <div>
           <p className="font-semibold text-[#1B1F4B]">{name}</p>
           {role && (
-            <p className="text-sm text-gray-500 dark:text-gray-400">{role}</p>
+            <p className="text-sm text-gray-500">{role}</p>
           )}
         </div>
       </div>

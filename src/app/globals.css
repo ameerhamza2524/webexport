@@ -7,18 +7,18 @@
   --color-accent: #1FB6A6;
   --color-accent-light: #2CC5B5;
   --color-accent-dark: #189E92;
-  --color-surface: #F4F5F7;
-  --color-surface-dark: #E8EAEE;
+  --color-surface: #F0F9F8;
+  --color-surface-alt: #F4F5F7;
   --color-muted: #64748B;
   --color-border: #E2E8F0;
-  --color-background: #FFFFFF;
+  --color-background: #F0F9F8;
   --color-foreground: #1B1F4B;
   --color-muted-foreground: #64748B;
   --font-sans: var(--font-inter), system-ui, -apple-system, sans-serif;
 }
 
 body {
-  background: #FFFFFF;
+  background: #F0F9F8;
   color: #1B1F4B;
   font-family: var(--font-sans);
 }

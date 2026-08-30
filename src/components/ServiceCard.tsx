@@ -21,7 +21,7 @@ export default function ServiceCard({
   return (
     <Link
       href={href}
-      className={`group relative block rounded-2xl border border-gray-200 bg-white p-8 transition-all duration-300 hover:-translate-y-1 hover:border-[#1FB6A6]/30 hover:shadow-xl ${className}`}
+      className={`group relative block rounded-2xl border border-gray-200 bg-[#F0F9F8] p-8 transition-all duration-300 hover:-translate-y-1 hover:border-[#1FB6A6]/30 hover:shadow-xl ${className}`}
     >
       <span className="mb-4 inline-block text-sm font-semibold text-[#1FB6A6]">
         {number}

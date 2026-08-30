@@ -56,14 +56,14 @@ export default function PortfolioCard({
         </div>
 
         <div className="absolute left-4 top-4">
-          <span className="inline-block rounded-full bg-white/90 px-3 py-1 text-xs font-medium text-gray-900 backdrop-blur-sm dark:bg-gray-900/90 dark:text-white">
+          <span className="inline-block rounded-full bg-white/90 px-3 py-1 text-xs font-medium text-gray-900 backdrop-blur-sm">
             {category}
           </span>
         </div>
       </motion.div>
 
       <div className="mt-4">
-        <h3 className="text-lg font-semibold text-gray-900 dark:text-white">
+        <h3 className="text-lg font-semibold text-gray-900">
           {title}
         </h3>
       </div>

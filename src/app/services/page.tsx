@@ -62,8 +62,8 @@ const services = [
 
 export default function ServicesPage() {
   return (
-    <div className="min-h-screen bg-background">
-      <section className="relative bg-gradient-to-b from-primary/5 to-background py-16 md:py-24">
+    <div className="min-h-screen bg-[#F0F9F8]">
+      <section className="relative bg-[#1B1F4B] py-16 md:py-24">
         <div className="container mx-auto px-4">
           <AnimateIn>
             <SectionHeading

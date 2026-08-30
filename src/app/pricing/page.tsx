@@ -118,7 +118,7 @@ const faqs = [
 export default function PricingPage() {
   return (
     <div className="min-h-screen bg-background">
-      <section className="relative bg-gradient-to-b from-primary/5 to-background py-16 md:py-24">
+      <section className="relative bg-[#1B1F4B] py-16 md:py-24">
         <div className="container mx-auto px-4">
           <AnimateIn>
             <SectionHeading
@@ -137,8 +137,8 @@ export default function PricingPage() {
                 <div
                   className={`relative flex flex-col rounded-3xl border p-8 transition-shadow duration-300 ${
                     tier.popular
-                      ? "border-[#1FB6A6]/50 bg-gradient-to-b from-[#F4F5F7] to-white shadow-xl shadow-[#1FB6A6]/10 dark:from-[#1FB6A6]/30 dark:to-gray-900"
-                      : "border-gray-200 bg-white shadow-lg hover:shadow-xl dark:border-gray-800 dark:bg-gray-900"
+                      ? "border-[#1FB6A6]/50 bg-gradient-to-b from-[#F4F5F7] to-white shadow-xl shadow-[#1FB6A6]/10"
+                      : "border-gray-200 bg-[#F0F9F8] shadow-lg hover:shadow-xl"
                   }`}
                 >
                   {tier.popular && (
@@ -153,25 +153,25 @@ export default function PricingPage() {
                     <div
                       className={`mb-4 inline-flex h-12 w-12 items-center justify-center rounded-2xl ${
                         tier.popular
-                          ? "bg-[#F4F5F7] text-[#1FB6A6] dark:bg-[#1FB6A6]/50 dark:text-[#1FB6A6]"
-                          : "bg-gray-100 text-gray-600 dark:bg-gray-800 dark:text-gray-400"
+                          ? "bg-[#F4F5F7] text-[#1FB6A6]"
+                          : "bg-gray-100 text-gray-600"
                       }`}
                     >
                       <tier.icon className="h-6 w-6" />
                     </div>
-                    <h3 className="text-2xl font-bold text-gray-900 dark:text-white">
+                    <h3 className="text-2xl font-bold text-gray-900">
                       {tier.name}
                     </h3>
-                    <p className="mt-1 text-sm text-gray-500 dark:text-gray-400">
+                    <p className="mt-1 text-sm text-gray-500">
                       {tier.tagline}
                     </p>
                   </div>
 
                   <div className="mb-8">
-                    <span className="text-4xl font-bold text-gray-900 dark:text-white">
+                    <span className="text-4xl font-bold text-gray-900">
                       Custom
                     </span>
-                    <p className="mt-2 text-sm text-gray-500 dark:text-gray-400">
+                    <p className="mt-2 text-sm text-gray-500">
                       Tailored to your project scope
                     </p>
                   </div>
@@ -182,11 +182,11 @@ export default function PricingPage() {
                         <Check
                           className={`mt-0.5 h-5 w-5 flex-shrink-0 ${
                             tier.popular
-                              ? "text-[#1FB6A6] dark:text-[#1FB6A6]"
+                              ? "text-[#1FB6A6]"
                               : "text-green-500"
                           }`}
                         />
-                        <span className="text-sm text-gray-600 dark:text-gray-300">
+                        <span className="text-sm text-gray-600">
                           {feature}
                         </span>
                       </li>
@@ -198,7 +198,7 @@ export default function PricingPage() {
                     className={`flex w-full items-center justify-center gap-2 rounded-full px-6 py-3.5 text-sm font-semibold transition-all ${
                       tier.popular
                         ? "bg-gradient-to-r from-[#1FB6A6] to-[#189E92] text-white shadow-lg shadow-[#1FB6A6]/25 hover:shadow-xl hover:shadow-[#1FB6A6]/30"
-                        : "border-2 border-gray-200 text-gray-900 hover:border-gray-900 hover:bg-gray-900 hover:text-white dark:border-gray-700 dark:text-white dark:hover:border-white dark:hover:bg-white dark:hover:text-gray-900"
+                        : "border-2 border-gray-200 text-gray-900 hover:border-gray-900 hover:bg-gray-900 hover:text-white"
                     }`}
                   >
                     {tier.buttonText}
@@ -211,7 +211,7 @@ export default function PricingPage() {
         </div>
       </section>
 
-      <section className="bg-gray-50 py-16 md:py-24 dark:bg-gray-900/50">
+      <section className="bg-[#F4F5F7] py-16 md:py-24">
         <div className="container mx-auto px-4">
           <AnimateIn>
             <SectionHeading
@@ -223,11 +223,11 @@ export default function PricingPage() {
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {reasons.map((reason, index) => (
               <AnimateIn key={reason.title} delay={index * 0.1}>
-                <div className="rounded-2xl border border-gray-200 bg-white p-6 transition-shadow duration-300 hover:shadow-lg dark:border-gray-800 dark:bg-gray-900">
-                  <h3 className="mb-2 text-lg font-semibold text-gray-900 dark:text-white">
+                <div className="rounded-2xl border border-gray-200 bg-[#F0F9F8] p-6 transition-shadow duration-300 hover:shadow-lg">
+                  <h3 className="mb-2 text-lg font-semibold text-gray-900">
                     {reason.title}
                   </h3>
-                  <p className="text-sm leading-relaxed text-gray-600 dark:text-gray-400">
+                  <p className="text-sm leading-relaxed text-gray-600">
                     {reason.description}
                   </p>
                 </div>
@@ -249,13 +249,13 @@ export default function PricingPage() {
           <div className="space-y-4">
             {faqs.map((faq, index) => (
               <AnimateIn key={faq.question} delay={index * 0.05}>
-                <details className="group rounded-2xl border border-gray-200 bg-white transition-shadow duration-300 hover:shadow-md dark:border-gray-800 dark:bg-gray-900">
-                  <summary className="flex cursor-pointer items-center justify-between gap-4 p-6 font-semibold text-gray-900 dark:text-white">
+                <details className="group rounded-2xl border border-gray-200 bg-[#F0F9F8] transition-shadow duration-300 hover:shadow-md">
+                  <summary className="flex cursor-pointer items-center justify-between gap-4 p-6 font-semibold text-gray-900">
                     <span>{faq.question}</span>
                     <HelpCircle className="h-5 w-5 flex-shrink-0 text-gray-400 transition-transform duration-300 group-open:rotate-12" />
                   </summary>
                   <div className="px-6 pb-6">
-                    <p className="text-sm leading-relaxed text-gray-600 dark:text-gray-400">
+                    <p className="text-sm leading-relaxed text-gray-600">
                       {faq.answer}
                     </p>
                   </div>

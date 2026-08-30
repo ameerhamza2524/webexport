@@ -64,8 +64,8 @@ const categoryColors: Record<string, string> = {
 
 export default function BlogPage() {
   return (
-    <div className="min-h-screen bg-background">
-      <section className="relative bg-gradient-to-b from-primary/5 to-background py-16 md:py-24">
+    <div className="min-h-screen bg-[#F0F9F8]">
+      <section className="relative bg-[#1B1F4B] py-16 md:py-24">
         <div className="container mx-auto px-4">
           <AnimateIn>
             <SectionHeading
@@ -78,9 +78,9 @@ export default function BlogPage() {
 
       <section className="py-16 md:py-24">
         <div className="container mx-auto px-4">
-          <div className="rounded-2xl border border-dashed border-gray-300 bg-gray-50 p-12 text-center dark:border-gray-700 dark:bg-gray-900/50">
-            <h3 className="text-xl font-bold text-gray-900 dark:text-white">Articles Coming Soon</h3>
-            <p className="mt-2 text-gray-600 dark:text-gray-400">
+          <div className="rounded-2xl border border-dashed border-gray-300 bg-[#F4F5F7] p-12 text-center">
+            <h3 className="text-xl font-bold text-gray-900">Articles Coming Soon</h3>
+            <p className="mt-2 text-gray-600">
               We're working on creating valuable content for you. Stay tuned for expert insights and tips.
             </p>
           </div>

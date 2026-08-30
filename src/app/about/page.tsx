@@ -67,7 +67,7 @@ export default function AboutPage() {
       </section>
 
       {/* Company Story */}
-      <section className="py-20 sm:py-28 bg-white">
+      <section className="py-20 sm:py-28 bg-[#F0F9F8]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
             <AnimateIn direction="left">
@@ -125,7 +125,7 @@ export default function AboutPage() {
       </section>
 
       {/* Mission & Vision */}
-      <section className="py-20 sm:py-28 bg-gray-50">
+      <section className="py-20 sm:py-28 bg-[#F4F5F7]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <AnimateIn>
             <SectionHeading
@@ -136,7 +136,7 @@ export default function AboutPage() {
 
           <div className="mt-12 grid md:grid-cols-2 gap-8">
             <AnimateIn direction="left">
-              <div className="relative p-8 rounded-2xl bg-white border border-gray-100 shadow-sm hover:shadow-md transition-shadow duration-300 h-full">
+              <div className="relative p-8 rounded-2xl bg-[#F0F9F8] border border-gray-100 shadow-sm hover:shadow-md transition-shadow duration-300 h-full">
                 <div className="w-14 h-14 rounded-xl bg-gradient-to-br from-[#1FB6A6] to-[#189E92] flex items-center justify-center mb-6">
                   <span className="text-2xl font-bold text-white">M</span>
                 </div>
@@ -151,7 +151,7 @@ export default function AboutPage() {
             </AnimateIn>
 
             <AnimateIn direction="right">
-              <div className="relative p-8 rounded-2xl bg-white border border-gray-100 shadow-sm hover:shadow-md transition-shadow duration-300 h-full">
+              <div className="relative p-8 rounded-2xl bg-[#F0F9F8] border border-gray-100 shadow-sm hover:shadow-md transition-shadow duration-300 h-full">
                 <div className="w-14 h-14 rounded-xl bg-gradient-to-br from-[#1FB6A6] to-[#189E92] flex items-center justify-center mb-6">
                   <span className="text-2xl font-bold text-white">V</span>
                 </div>
@@ -169,7 +169,7 @@ export default function AboutPage() {
       </section>
 
       {/* Key Values */}
-      <section className="py-20 sm:py-28 bg-white">
+      <section className="py-20 sm:py-28 bg-[#F0F9F8]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <AnimateIn>
             <SectionHeading
@@ -181,7 +181,7 @@ export default function AboutPage() {
           <div className="mt-12 grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
             {values.map((value, index) => (
               <AnimateIn key={value.title} delay={index * 0.1}>
-                <div className="group p-6 rounded-2xl bg-gray-50 border border-gray-100 hover:bg-gradient-to-br hover:from-[#F4F5F7] hover:to-[#F4F5F7] hover:border-[#1FB6A6]/30 transition-all duration-300 h-full">
+                <div className="group p-6 rounded-2xl bg-[#F4F5F7] border border-gray-100 hover:bg-gradient-to-br hover:from-[#F4F5F7] hover:to-[#F4F5F7] hover:border-[#1FB6A6]/30 transition-all duration-300 h-full">
                   <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-[#1FB6A6] to-[#189E92] flex items-center justify-center mb-5 group-hover:scale-110 transition-transform duration-300">
                     <value.icon className="w-6 h-6 text-white" />
                   </div>
@@ -199,7 +199,7 @@ export default function AboutPage() {
       </section>
 
       {/* Team Section */}
-      <section className="py-20 sm:py-28 bg-gray-50">
+      <section className="py-20 sm:py-28 bg-[#F4F5F7]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <AnimateIn>
             <SectionHeading
@@ -237,7 +237,7 @@ export default function AboutPage() {
       </section>
 
       {/* CTA Section */}
-      <section className="py-20 sm:py-28 bg-white">
+      <section className="py-20 sm:py-28 bg-[#F0F9F8]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <AnimateIn>
             <CTASection

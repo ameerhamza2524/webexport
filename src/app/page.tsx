@@ -212,8 +212,8 @@ export default function Home() {
   return (
     <>
       {/* Hero Section */}
-      <section className="relative overflow-hidden bg-gradient-to-br from-slate-50 via-white to-blue-50/30 dark:from-gray-950 dark:via-gray-900 dark:to-blue-950">
-        <div className="absolute inset-0 bg-[url('/grid.svg')] opacity-[0.03] dark:opacity-[0.05]" />
+      <section className="relative overflow-hidden bg-[#F0F9F8]">
+        <div className="absolute inset-0 bg-[url('/grid.svg')] opacity-[0.03]" />
 
         <div className="relative mx-auto max-w-7xl px-4 py-24 sm:px-6 sm:py-32 lg:px-8 lg:py-40">
           <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
@@ -226,7 +226,7 @@ export default function Home() {
               </AnimateIn>
 
               <AnimateIn delay={0.1} direction="up">
-                <h1 className="mt-4 text-4xl font-bold tracking-tight text-gray-900 dark:text-white sm:text-5xl lg:text-6xl">
+                <h1 className="mt-4 text-4xl font-bold tracking-tight text-gray-900 sm:text-5xl lg:text-6xl">
                   We Build Digital Experiences That{" "}
                   <span className="bg-gradient-to-r from-[#1FB6A6] to-[#189E92] bg-clip-text text-transparent">
                     Grow Your Business
@@ -235,7 +235,7 @@ export default function Home() {
               </AnimateIn>
 
               <AnimateIn delay={0.2} direction="up">
-                <p className="mt-6 max-w-xl text-lg leading-relaxed text-gray-600 dark:text-gray-400">
+                <p className="mt-6 max-w-xl text-lg leading-relaxed text-gray-600">
                   From stunning web development and creative design to powerful
                   digital marketing strategies — we deliver end-to-end solutions
                   that help your brand stand out in the digital world.
@@ -253,7 +253,7 @@ export default function Home() {
                   </Link>
                   <Link
                     href="/services"
-                    className="inline-flex items-center justify-center gap-2 rounded-full border-2 border-gray-200 px-8 py-3.5 text-sm font-semibold text-gray-700 transition-all hover:border-[#1FB6A6] hover:text-[#1FB6A6] dark:border-gray-700 dark:text-gray-300"
+                    className="inline-flex items-center justify-center gap-2 rounded-full border-2 border-gray-200 px-8 py-3.5 text-sm font-semibold text-gray-700 transition-all hover:border-[#1FB6A6] hover:text-[#1FB6A6]"
                   >
                     Explore Our Services
                   </Link>
@@ -281,10 +281,10 @@ export default function Home() {
       </section>
 
       {/* Client Logos Section */}
-      <section className="border-y border-gray-100 bg-white py-16 dark:border-gray-800 dark:bg-gray-950">
+      <section className="border-y border-gray-200/60 bg-[#F4F5F7] py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <AnimateIn>
-            <p className="mb-10 text-center text-sm font-semibold uppercase tracking-widest text-gray-400 dark:text-gray-500">
+            <p className="mb-10 text-center text-sm font-semibold uppercase tracking-widest text-gray-400">
               Trusted By Leading Brands
             </p>
           </AnimateIn>
@@ -292,7 +292,7 @@ export default function Home() {
           <div className="grid grid-cols-2 gap-6 sm:grid-cols-3 lg:grid-cols-5">
             {clients.map((client, index) => (
               <AnimateIn key={client.name} delay={index * 0.1}>
-                <div className="flex items-center justify-center rounded-xl border border-gray-100 bg-white px-6 py-5 transition-all hover:border-[#1FB6A6]/30 hover:shadow-md dark:border-gray-800 dark:bg-gray-900">
+                <div className="flex items-center justify-center rounded-xl border border-gray-100 bg-[#F0F9F8] px-6 py-5 transition-all hover:border-[#1FB6A6]/30 hover:shadow-md">
                   <img
                     src={client.logo}
                     alt={client.name}
@@ -306,7 +306,7 @@ export default function Home() {
       </section>
 
       {/* About Section */}
-      <section className="bg-white py-24 dark:bg-gray-950">
+      <section className="bg-[#F0F9F8] py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid items-center gap-16 lg:grid-cols-2">
             {/* Left: Text */}
@@ -320,7 +320,7 @@ export default function Home() {
               </AnimateIn>
 
               <AnimateIn delay={0.1} direction="left">
-                <p className="mt-6 text-lg leading-relaxed text-gray-600 dark:text-gray-400">
+                <p className="mt-6 text-lg leading-relaxed text-gray-600">
                   WebExperts is a premium digital agency based in Pakistan,
                   delivering world-class IT solutions to clients across the
                   globe. With over a decade of experience, we specialize in
@@ -330,7 +330,7 @@ export default function Home() {
               </AnimateIn>
 
               <AnimateIn delay={0.2} direction="left">
-                <p className="mt-4 text-lg leading-relaxed text-gray-600 dark:text-gray-400">
+                <p className="mt-4 text-lg leading-relaxed text-gray-600">
                   Our team of designers, developers, and strategists work
                   collaboratively to transform your vision into reality — on
                   time, within budget, and beyond expectations.
@@ -346,7 +346,7 @@ export default function Home() {
                   ].map((item) => (
                     <div key={item} className="flex items-center gap-3">
                       <CheckCircle className="h-5 w-5 flex-shrink-0 text-[#1FB6A6]" />
-                      <span className="font-medium text-gray-700 dark:text-gray-300">
+                      <span className="font-medium text-gray-700">
                         {item}
                       </span>
                     </div>
@@ -369,11 +369,11 @@ export default function Home() {
             <AnimateIn direction="right" delay={0.2}>
               <div className="relative">
                 <div className="aspect-square rounded-3xl bg-gradient-to-br from-[#1FB6A6] via-[#189E92] to-[#1B1F4B] shadow-2xl shadow-[#1FB6A6]/20" />
-                <div className="absolute -bottom-6 -left-6 rounded-2xl bg-white p-6 shadow-xl dark:bg-gray-900">
-                  <p className="text-3xl font-bold text-gray-900 dark:text-white">
+                <div className="absolute -bottom-6 -left-6 rounded-2xl bg-[#F0F9F8] p-6 shadow-xl">
+                  <p className="text-3xl font-bold text-gray-900">
                     10+
                   </p>
-                  <p className="text-sm text-gray-500 dark:text-gray-400">
+                  <p className="text-sm text-gray-500">
                     Years of Excellence
                   </p>
                 </div>
@@ -384,7 +384,7 @@ export default function Home() {
       </section>
 
       {/* Services Section */}
-      <section className="bg-gray-50 py-24 dark:bg-gray-900">
+      <section className="bg-[#F4F5F7] py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <AnimateIn>
             <SectionHeading
@@ -426,7 +426,7 @@ export default function Home() {
       </section>
 
       {/* Why Choose Us Section */}
-      <section className="bg-white py-24 dark:bg-gray-950">
+      <section className="bg-[#F0F9F8] py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid items-start gap-16 lg:grid-cols-2">
             <div>
@@ -457,7 +457,7 @@ export default function Home() {
       </section>
 
       {/* Portfolio Preview */}
-      <section className="bg-gray-50 py-24 dark:bg-gray-900">
+      <section className="bg-[#F4F5F7] py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <AnimateIn>
             <SectionHeading
@@ -488,7 +488,7 @@ export default function Home() {
             <div className="mt-12 text-center">
               <Link
                 href="/portfolio"
-                className="inline-flex items-center gap-2 rounded-full border-2 border-gray-200 px-8 py-3.5 text-sm font-semibold text-gray-700 transition-all hover:border-[#1FB6A6] hover:text-[#1FB6A6] dark:border-gray-700 dark:text-gray-300"
+                className="inline-flex items-center gap-2 rounded-full border-2 border-gray-200 px-8 py-3.5 text-sm font-semibold text-gray-700 transition-all hover:border-[#1FB6A6] hover:text-[#1FB6A6]"
               >
                 View All Projects
                 <ArrowRight className="h-4 w-4" />
@@ -499,7 +499,7 @@ export default function Home() {
       </section>
 
       {/* Testimonials Section */}
-      <section className="bg-white py-24 dark:bg-gray-950">
+      <section className="bg-[#F0F9F8] py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <AnimateIn>
             <SectionHeading
@@ -527,7 +527,7 @@ export default function Home() {
       </section>
 
       {/* CTA Section */}
-      <section className="bg-gray-50 py-24 dark:bg-gray-900">
+      <section className="bg-[#F4F5F7] py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <AnimateIn>
             <CTASection
