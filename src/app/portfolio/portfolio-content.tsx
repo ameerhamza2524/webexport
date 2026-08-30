@@ -37,20 +37,20 @@ const projects: Project[] = [
 
 const categoryGradients: Record<string, string[]> = {
   Websites: [
-    "from-blue-500 to-indigo-600",
-    "from-cyan-500 to-blue-600",
-    "from-sky-500 to-blue-600",
-    "from-blue-400 to-indigo-500",
+    "from-[#1FB6A6] to-[#189E92]",
+    "from-[#2CC5B5] to-[#1B1F4B]",
+    "from-[#2CC5B5] to-[#1B1F4B]",
+    "from-[#2CC5B5] to-[#252A5A]",
   ],
   "Logo Design": [
-    "from-blue-600 to-cyan-600",
-    "from-blue-500 to-indigo-600",
-    "from-blue-400 to-blue-600",
+    "from-[#1B1F4B] to-[#2CC5B5]",
+    "from-[#1FB6A6] to-[#189E92]",
+    "from-[#2CC5B5] to-[#1B1F4B]",
   ],
   "Social Media": [
     "from-orange-500 to-red-600",
     "from-amber-500 to-orange-600",
-    "from-blue-500 to-indigo-600",
+    "from-[#1FB6A6] to-[#189E92]",
     "from-red-400 to-orange-500",
   ],
 };
@@ -95,7 +95,7 @@ export default function PortfolioContent() {
                   onClick={() => setActiveCategory(cat)}
                   className={`rounded-full px-6 py-2.5 text-sm font-medium transition-all duration-300 ${
                     activeCategory === cat
-                      ? "bg-gradient-to-r from-blue-600 to-indigo-600 text-white shadow-lg shadow-blue-500/25"
+                      ? "bg-gradient-to-r from-[#1FB6A6] to-[#189E92] text-white shadow-lg shadow-[#1FB6A6]/25"
                       : "border border-gray-200 bg-white text-gray-600 hover:border-gray-900 hover:text-gray-900 dark:border-gray-700 dark:bg-gray-900 dark:text-gray-400 dark:hover:border-white dark:hover:text-white"
                   }`}
                 >

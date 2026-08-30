@@ -1,18 +1,18 @@
 @import "tailwindcss";
 
 @theme inline {
-  --color-primary: #0B1220;
-  --color-primary-light: #162032;
+  --color-primary: #1B1F4B;
+  --color-primary-light: #252A5A;
   --color-primary-foreground: #ffffff;
-  --color-accent: #2563EB;
-  --color-accent-light: #3B82F6;
-  --color-accent-dark: #1D4ED8;
-  --color-surface: #F8FAFC;
-  --color-surface-dark: #F1F5F9;
+  --color-accent: #1FB6A6;
+  --color-accent-light: #2CC5B5;
+  --color-accent-dark: #189E92;
+  --color-surface: #F4F5F7;
+  --color-surface-dark: #E8EAEE;
   --color-muted: #64748B;
   --color-border: #E2E8F0;
   --color-background: #FFFFFF;
-  --color-foreground: #111827;
+  --color-foreground: #1B1F4B;
   --color-muted-foreground: #64748B;
   --font-sans: var(--font-inter), system-ui, -apple-system, sans-serif;
 }
@@ -23,19 +23,19 @@ html {
 
 body {
   background: #FFFFFF;
-  color: #111827;
+  color: #1B1F4B;
   font-family: var(--font-sans);
 }
 
 .gradient-text {
-  background: linear-gradient(135deg, #2563EB, #1D4ED8);
+  background: linear-gradient(135deg, #1FB6A6, #189E92);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
 }
 
 .gradient-bg {
-  background: linear-gradient(135deg, #2563EB, #1D4ED8);
+  background: linear-gradient(135deg, #1FB6A6, #189E92);
 }
 
 .glass {

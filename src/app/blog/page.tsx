@@ -54,12 +54,12 @@ const blogPosts = [
 ];
 
 const categoryColors: Record<string, string> = {
-  "Web Design": "from-blue-500 to-cyan-500",
+  "Web Design": "from-[#1FB6A6] to-[#2CC5B5]",
   SEO: "from-green-500 to-emerald-500",
-  Marketing: "from-blue-500 to-indigo-500",
+  Marketing: "from-[#1FB6A6] to-[#252A5A]",
   "E-commerce": "from-orange-500 to-red-500",
-  Development: "from-indigo-500 to-blue-500",
-  Design: "from-blue-500 to-indigo-500",
+  Development: "from-[#252A5A] to-[#1FB6A6]",
+  Design: "from-[#1FB6A6] to-[#252A5A]",
 };
 
 export default function BlogPage() {

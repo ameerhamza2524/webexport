@@ -47,15 +47,15 @@ export default function AboutPage() {
   return (
     <>
       {/* Hero Section */}
-      <section className="relative overflow-hidden bg-[#0B1220] pt-16 pb-20 sm:pt-24 sm:pb-28">
-        <div className="absolute inset-0 bg-gradient-to-br from-blue-600/20 via-transparent to-indigo-600/20" />
-        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] h-[600px] bg-blue-500/10 rounded-full blur-3xl" />
+      <section className="relative overflow-hidden bg-[#1B1F4B] pt-16 pb-20 sm:pt-24 sm:pb-28">
+        <div className="absolute inset-0 bg-gradient-to-br from-[#1FB6A6]/20 via-transparent to-[#189E92]/20" />
+        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] h-[600px] bg-[#1FB6A6]/10 rounded-full blur-3xl" />
 
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <AnimateIn>
             <h1 className="text-4xl font-bold tracking-tight text-white sm:text-5xl lg:text-6xl">
               About{" "}
-              <span className="bg-gradient-to-r from-blue-400 to-indigo-400 bg-clip-text text-transparent">
+              <span className="bg-gradient-to-r from-[#1FB6A6] to-[#189E92] bg-clip-text text-transparent">
                 WebExperts
               </span>
             </h1>
@@ -104,10 +104,10 @@ export default function AboutPage() {
 
             <AnimateIn direction="right">
               <div className="relative">
-                <div className="aspect-[4/3] rounded-2xl bg-gradient-to-br from-blue-100 to-indigo-100 overflow-hidden">
+                <div className="aspect-[4/3] rounded-2xl bg-gradient-to-br from-[#F4F5F7] to-[#F4F5F7] overflow-hidden">
                   <div className="absolute inset-0 flex items-center justify-center">
                     <div className="text-center">
-                      <div className="w-20 h-20 mx-auto rounded-2xl bg-gradient-to-br from-blue-500 to-indigo-600 flex items-center justify-center mb-4">
+                      <div className="w-20 h-20 mx-auto rounded-2xl bg-gradient-to-br from-[#1FB6A6] to-[#189E92] flex items-center justify-center mb-4">
                         <span className="text-3xl font-bold text-white">W</span>
                       </div>
                       <p className="text-sm text-gray-500 font-medium">
@@ -116,8 +116,8 @@ export default function AboutPage() {
                     </div>
                   </div>
                 </div>
-                <div className="absolute -bottom-6 -right-6 w-32 h-32 bg-gradient-to-br from-blue-500 to-indigo-600 rounded-2xl opacity-20 blur-sm" />
-                <div className="absolute -top-6 -left-6 w-24 h-24 bg-gradient-to-br from-blue-600 to-indigo-500 rounded-2xl opacity-20 blur-sm" />
+                <div className="absolute -bottom-6 -right-6 w-32 h-32 bg-gradient-to-br from-[#1FB6A6] to-[#189E92] rounded-2xl opacity-20 blur-sm" />
+                <div className="absolute -top-6 -left-6 w-24 h-24 bg-gradient-to-br from-[#1FB6A6] to-[#189E92] rounded-2xl opacity-20 blur-sm" />
               </div>
             </AnimateIn>
           </div>
@@ -137,7 +137,7 @@ export default function AboutPage() {
           <div className="mt-12 grid md:grid-cols-2 gap-8">
             <AnimateIn direction="left">
               <div className="relative p-8 rounded-2xl bg-white border border-gray-100 shadow-sm hover:shadow-md transition-shadow duration-300 h-full">
-                <div className="w-14 h-14 rounded-xl bg-gradient-to-br from-blue-500 to-blue-600 flex items-center justify-center mb-6">
+                <div className="w-14 h-14 rounded-xl bg-gradient-to-br from-[#1FB6A6] to-[#189E92] flex items-center justify-center mb-6">
                   <span className="text-2xl font-bold text-white">M</span>
                 </div>
                 <h3 className="text-2xl font-bold text-gray-900 mb-4">
@@ -152,7 +152,7 @@ export default function AboutPage() {
 
             <AnimateIn direction="right">
               <div className="relative p-8 rounded-2xl bg-white border border-gray-100 shadow-sm hover:shadow-md transition-shadow duration-300 h-full">
-                <div className="w-14 h-14 rounded-xl bg-gradient-to-br from-blue-500 to-blue-600 flex items-center justify-center mb-6">
+                <div className="w-14 h-14 rounded-xl bg-gradient-to-br from-[#1FB6A6] to-[#189E92] flex items-center justify-center mb-6">
                   <span className="text-2xl font-bold text-white">V</span>
                 </div>
                 <h3 className="text-2xl font-bold text-gray-900 mb-4">
@@ -181,8 +181,8 @@ export default function AboutPage() {
           <div className="mt-12 grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
             {values.map((value, index) => (
               <AnimateIn key={value.title} delay={index * 0.1}>
-                <div className="group p-6 rounded-2xl bg-gray-50 border border-gray-100 hover:bg-gradient-to-br hover:from-blue-50 hover:to-indigo-50 hover:border-blue-100 transition-all duration-300 h-full">
-                  <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-blue-500 to-indigo-600 flex items-center justify-center mb-5 group-hover:scale-110 transition-transform duration-300">
+                <div className="group p-6 rounded-2xl bg-gray-50 border border-gray-100 hover:bg-gradient-to-br hover:from-[#F4F5F7] hover:to-[#F4F5F7] hover:border-[#1FB6A6]/30 transition-all duration-300 h-full">
+                  <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-[#1FB6A6] to-[#189E92] flex items-center justify-center mb-5 group-hover:scale-110 transition-transform duration-300">
                     <value.icon className="w-6 h-6 text-white" />
                   </div>
                   <h3 className="text-lg font-bold text-gray-900 mb-2">
@@ -217,7 +217,7 @@ export default function AboutPage() {
             </p>
             <a
               href="/contact"
-              className="mt-8 inline-flex items-center gap-2 rounded-lg bg-blue-600 px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-blue-700"
+              className="mt-8 inline-flex items-center gap-2 rounded-lg bg-[#1FB6A6] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#189E92]"
             >
               Contact Us
             </a>
@@ -226,7 +226,7 @@ export default function AboutPage() {
       </section>
 
       {/* Stats */}
-      <section className="py-20 sm:py-28 bg-[#0B1220]">
+      <section className="py-20 sm:py-28 bg-[#1B1F4B]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-12">
             <StatsCounter end={14} suffix="+" label="Countries" />

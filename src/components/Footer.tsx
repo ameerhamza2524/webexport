@@ -77,7 +77,7 @@ export default function Footer() {
   };
 
   return (
-    <footer className="bg-[#0B1220] text-gray-300">
+    <footer className="bg-[#1B1F4B] text-gray-300">
       {/* Main Footer */}
       <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-4">
@@ -139,7 +139,7 @@ export default function Footer() {
             <h3 className="mb-4 text-lg font-semibold text-white">Contact</h3>
             <ul className="space-y-3">
               <li className="flex items-center gap-2">
-                <Phone className="h-4 w-4 shrink-0 text-blue-400" />
+                <Phone className="h-4 w-4 shrink-0 text-[#1FB6A6]" />
                 <a
                   href="tel:+923172988586"
                   className="transition-colors hover:text-white"
@@ -148,7 +148,7 @@ export default function Footer() {
                 </a>
               </li>
               <li className="flex items-center gap-2">
-                <Phone className="h-4 w-4 shrink-0 text-blue-400" />
+                <Phone className="h-4 w-4 shrink-0 text-[#1FB6A6]" />
                 <a
                   href="tel:+923312176504"
                   className="transition-colors hover:text-white"
@@ -157,7 +157,7 @@ export default function Footer() {
                 </a>
               </li>
               <li className="flex items-center gap-2">
-                <Mail className="h-4 w-4 shrink-0 text-blue-400" />
+                <Mail className="h-4 w-4 shrink-0 text-[#1FB6A6]" />
                 <a
                   href="mailto:info@webexperts.com.pk"
                   className="transition-colors hover:text-white"
@@ -166,7 +166,7 @@ export default function Footer() {
                 </a>
               </li>
               <li className="flex items-start gap-2">
-                <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-blue-400" />
+                <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#1FB6A6]" />
                 <span>WebExperts, Pakistan</span>
               </li>
             </ul>
@@ -182,7 +182,7 @@ export default function Footer() {
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label={social.label}
-                    className="flex h-9 w-9 items-center justify-center rounded-full bg-white/10 transition-colors hover:bg-blue-500 hover:text-white"
+                    className="flex h-9 w-9 items-center justify-center rounded-full bg-white/10 transition-colors hover:bg-[#1FB6A6] hover:text-white"
                   >
                     <Icon className="h-4 w-4" />
                   </a>
@@ -211,11 +211,11 @@ export default function Footer() {
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 required
-                className="flex-1 rounded-lg border border-white/10 bg-white/5 px-4 py-2.5 text-sm text-white placeholder-gray-500 outline-none transition-colors focus:border-blue-500 focus:ring-1 focus:ring-blue-500"
+                className="flex-1 rounded-lg border border-white/10 bg-white/5 px-4 py-2.5 text-sm text-white placeholder-gray-500 outline-none transition-colors focus:border-[#1FB6A6] focus:ring-1 focus:ring-[#1FB6A6]"
               />
               <button
                 type="submit"
-                className="shrink-0 rounded-lg bg-blue-600 px-6 py-2.5 text-sm font-medium text-white transition-colors hover:bg-blue-700"
+                className="shrink-0 rounded-lg bg-[#1FB6A6] px-6 py-2.5 text-sm font-medium text-white transition-colors hover:bg-[#189E92]"
               >
                 Subscribe
               </button>

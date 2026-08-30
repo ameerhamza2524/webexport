@@ -46,11 +46,11 @@ export default function StatsCounter({
 
   return (
     <div ref={ref} className={`text-center ${className}`}>
-      <div className="text-4xl font-bold tracking-tight text-gray-900 dark:text-white sm:text-5xl lg:text-6xl">
+      <div className="text-4xl font-bold tracking-tight text-white sm:text-5xl lg:text-6xl">
         {count.toLocaleString()}
         {suffix}
       </div>
-      <p className="mt-2 text-sm font-medium uppercase tracking-wider text-gray-500 dark:text-gray-400">
+      <p className="mt-2 text-sm font-medium uppercase tracking-wider text-gray-300">
         {label}
       </p>
     </div>

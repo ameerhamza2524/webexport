@@ -176,7 +176,7 @@ export default function GetAQuotePage() {
                   <div
                     className={`flex h-10 w-10 items-center justify-center rounded-full text-sm font-bold transition-colors ${
                       step >= 1
-                        ? "bg-gradient-to-r from-blue-600 to-indigo-600 text-white"
+                        ? "bg-gradient-to-r from-[#1FB6A6] to-[#189E92] text-white"
                         : "bg-gray-200 text-gray-500 dark:bg-gray-700 dark:text-gray-400"
                     }`}
                   >
@@ -191,7 +191,7 @@ export default function GetAQuotePage() {
                   <div
                     className={`flex h-10 w-10 items-center justify-center rounded-full text-sm font-bold transition-colors ${
                       step >= 2
-                        ? "bg-gradient-to-r from-blue-600 to-indigo-600 text-white"
+                        ? "bg-gradient-to-r from-[#1FB6A6] to-[#189E92] text-white"
                         : "bg-gray-200 text-gray-500 dark:bg-gray-700 dark:text-gray-400"
                     }`}
                   >
@@ -215,7 +215,7 @@ export default function GetAQuotePage() {
                       type="text"
                       value={step1.name}
                       onChange={handleStep1Change}
-                      className="w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-gray-900 transition-colors focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20 dark:border-gray-700 dark:bg-gray-800 dark:text-white"
+                      className="w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-gray-900 transition-colors focus:border-[#1FB6A6] focus:outline-none focus:ring-2 focus:ring-[#1FB6A6]/20 dark:border-gray-700 dark:bg-gray-800 dark:text-white"
                       placeholder="John Doe"
                     />
                     {errors.name && <p className="mt-1 text-sm text-red-500">{errors.name}</p>}
@@ -231,7 +231,7 @@ export default function GetAQuotePage() {
                       type="email"
                       value={step1.email}
                       onChange={handleStep1Change}
-                      className="w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-gray-900 transition-colors focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20 dark:border-gray-700 dark:bg-gray-800 dark:text-white"
+                      className="w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-gray-900 transition-colors focus:border-[#1FB6A6] focus:outline-none focus:ring-2 focus:ring-[#1FB6A6]/20 dark:border-gray-700 dark:bg-gray-800 dark:text-white"
                       placeholder="john@example.com"
                     />
                     {errors.email && <p className="mt-1 text-sm text-red-500">{errors.email}</p>}
@@ -247,7 +247,7 @@ export default function GetAQuotePage() {
                       type="tel"
                       value={step1.phone}
                       onChange={handleStep1Change}
-                      className="w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-gray-900 transition-colors focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20 dark:border-gray-700 dark:bg-gray-800 dark:text-white"
+                      className="w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-gray-900 transition-colors focus:border-[#1FB6A6] focus:outline-none focus:ring-2 focus:ring-[#1FB6A6]/20 dark:border-gray-700 dark:bg-gray-800 dark:text-white"
                       placeholder="+92-317-298-8586"
                     />
                     {errors.phone && <p className="mt-1 text-sm text-red-500">{errors.phone}</p>}
@@ -263,14 +263,14 @@ export default function GetAQuotePage() {
                       type="text"
                       value={step1.company}
                       onChange={handleStep1Change}
-                      className="w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-gray-900 transition-colors focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20 dark:border-gray-700 dark:bg-gray-800 dark:text-white"
+                      className="w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-gray-900 transition-colors focus:border-[#1FB6A6] focus:outline-none focus:ring-2 focus:ring-[#1FB6A6]/20 dark:border-gray-700 dark:bg-gray-800 dark:text-white"
                       placeholder="Your Company (optional)"
                     />
                   </div>
 
                   <button
                     type="submit"
-                    className="flex w-full items-center justify-center gap-2 rounded-lg bg-gradient-to-r from-blue-600 to-indigo-600 px-6 py-3.5 text-sm font-semibold text-white transition-all hover:from-blue-700 hover:to-indigo-700 hover:shadow-lg"
+                    className="flex w-full items-center justify-center gap-2 rounded-lg bg-gradient-to-r from-[#1FB6A6] to-[#189E92] px-6 py-3.5 text-sm font-semibold text-white transition-all hover:from-[#189E92] hover:to-[#1B1F4B] hover:shadow-lg"
                   >
                     Next Step
                     <ArrowRight className="h-4 w-4" />
@@ -289,7 +289,7 @@ export default function GetAQuotePage() {
                       name="service"
                       value={step2.service}
                       onChange={handleStep2Change}
-                      className="w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-gray-900 transition-colors focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20 dark:border-gray-700 dark:bg-gray-800 dark:text-white"
+                      className="w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-gray-900 transition-colors focus:border-[#1FB6A6] focus:outline-none focus:ring-2 focus:ring-[#1FB6A6]/20 dark:border-gray-700 dark:bg-gray-800 dark:text-white"
                     >
                       <option value="">Select a service</option>
                       {serviceOptions.map((s) => (
@@ -308,7 +308,7 @@ export default function GetAQuotePage() {
                       name="budget"
                       value={step2.budget}
                       onChange={handleStep2Change}
-                      className="w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-gray-900 transition-colors focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20 dark:border-gray-700 dark:bg-gray-800 dark:text-white"
+                      className="w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-gray-900 transition-colors focus:border-[#1FB6A6] focus:outline-none focus:ring-2 focus:ring-[#1FB6A6]/20 dark:border-gray-700 dark:bg-gray-800 dark:text-white"
                     >
                       <option value="">Select your budget</option>
                       {budgetOptions.map((b) => (
@@ -328,7 +328,7 @@ export default function GetAQuotePage() {
                       rows={5}
                       value={step2.details}
                       onChange={handleStep2Change}
-                      className="w-full resize-none rounded-lg border border-gray-300 bg-white px-4 py-3 text-gray-900 transition-colors focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20 dark:border-gray-700 dark:bg-gray-800 dark:text-white"
+                      className="w-full resize-none rounded-lg border border-gray-300 bg-white px-4 py-3 text-gray-900 transition-colors focus:border-[#1FB6A6] focus:outline-none focus:ring-2 focus:ring-[#1FB6A6]/20 dark:border-gray-700 dark:bg-gray-800 dark:text-white"
                       placeholder="Describe your project, goals, timeline, and any specific requirements..."
                     />
                     {errors.details && <p className="mt-1 text-sm text-red-500">{errors.details}</p>}
@@ -345,7 +345,7 @@ export default function GetAQuotePage() {
                     </button>
                     <button
                       type="submit"
-                      className="flex flex-1 items-center justify-center gap-2 rounded-lg bg-gradient-to-r from-blue-600 to-indigo-600 px-6 py-3.5 text-sm font-semibold text-white transition-all hover:from-blue-700 hover:to-indigo-700 hover:shadow-lg"
+                      className="flex flex-1 items-center justify-center gap-2 rounded-lg bg-gradient-to-r from-[#1FB6A6] to-[#189E92] px-6 py-3.5 text-sm font-semibold text-white transition-all hover:from-[#189E92] hover:to-[#1B1F4B] hover:shadow-lg"
                     >
                       Submit Request
                       <Check className="h-4 w-4" />

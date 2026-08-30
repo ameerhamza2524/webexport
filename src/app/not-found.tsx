@@ -7,13 +7,13 @@ export default function NotFound() {
   const router = useRouter();
 
   return (
-    <section className="relative min-h-screen bg-[#0B1220] flex items-center justify-center overflow-hidden">
-      <div className="absolute inset-0 bg-gradient-to-br from-blue-600/20 via-transparent to-indigo-600/20" />
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-blue-500/10 rounded-full blur-3xl" />
+    <section className="relative min-h-screen bg-[#1B1F4B] flex items-center justify-center overflow-hidden">
+      <div className="absolute inset-0 bg-gradient-to-br from-[#1FB6A6]/20 via-transparent to-[#1B1F4B]/20" />
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-[#1FB6A6]/10 rounded-full blur-3xl" />
 
       <div className="relative text-center px-4">
         <h1 className="text-8xl font-bold tracking-tight text-white sm:text-9xl">
-          <span className="bg-gradient-to-r from-blue-400 to-indigo-400 bg-clip-text text-transparent">
+          <span className="bg-gradient-to-r from-[#2CC5B5] to-[#252A5A] bg-clip-text text-transparent">
             404
           </span>
         </h1>
@@ -26,7 +26,7 @@ export default function NotFound() {
         <div className="mt-10 flex items-center justify-center gap-4">
           <Link
             href="/"
-            className="rounded-lg bg-gradient-to-r from-blue-600 to-indigo-600 px-8 py-3.5 text-sm font-semibold text-white transition-all hover:from-blue-700 hover:to-indigo-700 hover:shadow-lg"
+            className="rounded-lg bg-gradient-to-r from-[#1FB6A6] to-[#189E92] px-8 py-3.5 text-sm font-semibold text-white transition-all hover:from-[#189E92] hover:to-[#1B1F4B] hover:shadow-lg"
           >
             Go Home
           </Link>

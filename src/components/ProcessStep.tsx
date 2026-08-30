@@ -20,22 +20,22 @@ export default function ProcessStep({
   return (
     <div className={`relative flex gap-6 ${className}`}>
       <div className="flex flex-col items-center">
-        <div className="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-blue-600 to-indigo-600 text-sm font-bold text-white shadow-lg">
+        <div className="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-[#1FB6A6] to-[#189E92] text-sm font-bold text-white shadow-lg">
           {number}
         </div>
         {!isLast && (
-          <div className="mt-2 h-full w-px bg-gradient-to-b from-blue-500/50 to-transparent" />
+          <div className="mt-2 h-full w-px bg-gradient-to-b from-[#1FB6A6]/50 to-transparent" />
         )}
       </div>
 
       <div className={`pb-12 ${isLast ? "pb-0" : ""}`}>
         <div className="mb-2 flex items-center gap-3">
-          <Icon className="h-5 w-5 text-blue-500 dark:text-blue-400" />
-          <h3 className="text-xl font-semibold text-gray-900 dark:text-white">
+          <Icon className="h-5 w-5 text-[#1FB6A6]" />
+          <h3 className="text-xl font-semibold text-[#1B1F4B]">
             {title}
           </h3>
         </div>
-        <p className="text-gray-600 dark:text-gray-400 leading-relaxed">
+        <p className="text-gray-600 leading-relaxed">
           {description}
         </p>
       </div>

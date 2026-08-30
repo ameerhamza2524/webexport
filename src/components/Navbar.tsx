@@ -66,7 +66,7 @@ export default function Navbar() {
       <nav
         className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
           isScrolled
-            ? "bg-[#0B1220]/95 backdrop-blur-md shadow-lg shadow-black/10 border-b border-white/5"
+            ? "bg-[#1B1F4B]/95 backdrop-blur-md shadow-lg shadow-black/10 border-b border-white/5"
             : "bg-transparent"
         }`}
         role="navigation"
@@ -77,7 +77,7 @@ export default function Navbar() {
             {/* Logo */}
             <Link
               href="/"
-              className="flex-shrink-0 text-2xl font-bold bg-gradient-to-r from-blue-500 to-blue-700 bg-clip-text text-transparent hover:from-blue-400 hover:to-blue-600 transition-all duration-300"
+              className="flex-shrink-0 text-2xl font-bold bg-gradient-to-r from-[#1FB6A6] to-[#189E92] bg-clip-text text-transparent hover:from-[#2CC5B5] hover:to-[#1FB6A6] transition-all duration-300"
               aria-label="WebExperts - Home"
             >
               WebExperts
@@ -117,7 +117,7 @@ export default function Navbar() {
                           animate={{ opacity: 1, y: 0, scale: 1 }}
                           exit={{ opacity: 0, y: 8, scale: 0.96 }}
                           transition={{ duration: 0.15, ease: "easeOut" }}
-                          className="absolute top-full left-0 mt-1 w-64 bg-[#1e293b] border border-white/10 rounded-xl shadow-xl shadow-black/20 py-2 overflow-hidden"
+                          className="absolute top-full left-0 mt-1 w-64 bg-[#252A5A] border border-white/10 rounded-xl shadow-xl shadow-black/20 py-2 overflow-hidden"
                           role="menu"
                         >
                           {link.children.map((child) => (
@@ -158,7 +158,7 @@ export default function Navbar() {
             <div className="hidden lg:block">
               <Link
                 href="/get-a-quote"
-                className="inline-flex items-center px-5 py-2.5 text-sm font-semibold text-white bg-blue-600 rounded-lg hover:bg-blue-700 transition-all duration-300 shadow-lg shadow-blue-500/25 hover:shadow-blue-500/40 hover:scale-[1.02] active:scale-[0.98]"
+                className="inline-flex items-center px-5 py-2.5 text-sm font-semibold text-white bg-[#1FB6A6] rounded-lg hover:bg-[#189E92] transition-all duration-300 shadow-lg shadow-[#1FB6A6]/25 hover:shadow-[#1FB6A6]/40 hover:scale-[1.02] active:scale-[0.98]"
               >
                 Get A Quote
               </Link>
@@ -196,13 +196,13 @@ export default function Navbar() {
               animate={{ x: 0 }}
               exit={{ x: "100%" }}
               transition={{ type: "spring", damping: 25, stiffness: 200 }}
-              className="fixed top-0 right-0 bottom-0 z-50 w-80 max-w-[85vw] bg-[#0B1220] border-l border-white/10 shadow-2xl lg:hidden overflow-y-auto"
+              className="fixed top-0 right-0 bottom-0 z-50 w-80 max-w-[85vw] bg-[#1B1F4B] border-l border-white/10 shadow-2xl lg:hidden overflow-y-auto"
               role="dialog"
               aria-modal="true"
               aria-label="Mobile navigation"
             >
               <div className="flex items-center justify-between p-4 border-b border-white/10">
-                <span className="text-xl font-bold bg-gradient-to-r from-blue-500 to-blue-700 bg-clip-text text-transparent">
+                <span className="text-xl font-bold bg-gradient-to-r from-[#1FB6A6] to-[#189E92] bg-clip-text text-transparent">
                   WebExperts
                 </span>
                 <button
@@ -294,7 +294,7 @@ export default function Navbar() {
                 >
                   <Link
                     href="/get-a-quote"
-                    className="block w-full text-center px-5 py-3 text-sm font-semibold text-white bg-blue-600 rounded-lg hover:bg-blue-700 transition-all duration-300 shadow-lg shadow-blue-500/25"
+                    className="block w-full text-center px-5 py-3 text-sm font-semibold text-white bg-[#1FB6A6] rounded-lg hover:bg-[#189E92] transition-all duration-300 shadow-lg shadow-[#1FB6A6]/25"
                   >
                     Get A Quote
                   </Link>

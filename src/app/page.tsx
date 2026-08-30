@@ -220,7 +220,7 @@ export default function Home() {
             {/* Left Content */}
             <div>
               <AnimateIn direction="up">
-                <span className="mb-4 inline-block rounded-full bg-blue-100 px-4 py-1.5 text-sm font-medium text-blue-700 dark:bg-blue-900/30 dark:text-blue-400">
+                <span className="mb-4 inline-block rounded-full bg-[#1FB6A6]/10 px-4 py-1.5 text-sm font-medium text-[#1FB6A6]">
                   Premium Digital Agency
                 </span>
               </AnimateIn>
@@ -228,7 +228,7 @@ export default function Home() {
               <AnimateIn delay={0.1} direction="up">
                 <h1 className="mt-4 text-4xl font-bold tracking-tight text-gray-900 dark:text-white sm:text-5xl lg:text-6xl">
                   We Build Digital Experiences That{" "}
-                  <span className="bg-gradient-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent">
+                  <span className="bg-gradient-to-r from-[#1FB6A6] to-[#189E92] bg-clip-text text-transparent">
                     Grow Your Business
                   </span>
                 </h1>
@@ -246,14 +246,14 @@ export default function Home() {
                 <div className="mt-10 flex flex-col gap-4 sm:flex-row">
                   <Link
                     href="/get-a-quote"
-                    className="inline-flex items-center justify-center gap-2 rounded-full bg-blue-600 px-8 py-3.5 text-sm font-semibold text-white shadow-lg shadow-blue-600/25 transition-all hover:bg-blue-700 hover:shadow-xl"
+                    className="inline-flex items-center justify-center gap-2 rounded-full bg-[#1FB6A6] px-8 py-3.5 text-sm font-semibold text-white shadow-lg shadow-[#1FB6A6]/25 transition-all hover:bg-[#189E92] hover:shadow-xl"
                   >
                     Get A Quote
                     <ArrowRight className="h-4 w-4" />
                   </Link>
                   <Link
                     href="/services"
-                    className="inline-flex items-center justify-center gap-2 rounded-full border-2 border-gray-200 px-8 py-3.5 text-sm font-semibold text-gray-700 transition-all hover:border-blue-600 hover:text-blue-600 dark:border-gray-700 dark:text-gray-300 dark:hover:border-blue-400 dark:hover:text-blue-400"
+                    className="inline-flex items-center justify-center gap-2 rounded-full border-2 border-gray-200 px-8 py-3.5 text-sm font-semibold text-gray-700 transition-all hover:border-[#1FB6A6] hover:text-[#1FB6A6] dark:border-gray-700 dark:text-gray-300"
                   >
                     Explore Our Services
                   </Link>
@@ -266,10 +266,10 @@ export default function Home() {
               <div className="relative hidden lg:block">
                 <div className="relative h-[480px] w-full">
                   {/* Decorative gradient cards */}
-                  <div className="absolute left-0 top-10 h-64 w-56 rounded-3xl bg-gradient-to-br from-blue-500 to-blue-700 shadow-2xl shadow-blue-500/20 transition-transform duration-500 hover:scale-105" />
-                  <div className="absolute left-40 top-0 h-56 w-56 rounded-3xl bg-gradient-to-br from-indigo-500 to-indigo-700 shadow-2xl shadow-indigo-500/20 transition-transform duration-500 hover:scale-105" />
-                  <div className="absolute bottom-10 left-16 h-56 w-56 rounded-3xl bg-gradient-to-br from-sky-400 to-blue-600 shadow-2xl shadow-sky-500/20 transition-transform duration-500 hover:scale-105" />
-                  <div className="absolute bottom-20 right-0 h-48 w-48 rounded-3xl bg-gradient-to-br from-blue-400 to-cyan-500 shadow-2xl shadow-blue-400/20 transition-transform duration-500 hover:scale-105" />
+                  <div className="absolute left-0 top-10 h-64 w-56 rounded-3xl bg-gradient-to-br from-[#1B1F4B] to-[#252A5A] shadow-2xl shadow-[#1B1F4B]/20 transition-transform duration-500 hover:scale-105" />
+                  <div className="absolute left-40 top-0 h-56 w-56 rounded-3xl bg-gradient-to-br from-[#1FB6A6] to-[#189E92] shadow-2xl shadow-[#1FB6A6]/20 transition-transform duration-500 hover:scale-105" />
+                  <div className="absolute bottom-10 left-16 h-56 w-56 rounded-3xl bg-gradient-to-br from-[#2CC5B5] to-[#1FB6A6] shadow-2xl shadow-[#2CC5B5]/20 transition-transform duration-500 hover:scale-105" />
+                  <div className="absolute bottom-20 right-0 h-48 w-48 rounded-3xl bg-gradient-to-br from-[#189E92] to-[#1B1F4B] shadow-2xl shadow-[#189E92]/20 transition-transform duration-500 hover:scale-105" />
                   {/* Floating accent shapes */}
                   <div className="absolute left-1/2 top-1/2 h-4 w-4 -translate-x-1/2 -translate-y-1/2 rounded-full bg-yellow-400 opacity-60" />
                   <div className="absolute bottom-32 right-20 h-3 w-3 rounded-full bg-green-400 opacity-60" />
@@ -292,7 +292,7 @@ export default function Home() {
           <div className="grid grid-cols-2 gap-6 sm:grid-cols-3 lg:grid-cols-5">
             {clients.map((client, index) => (
               <AnimateIn key={client.name} delay={index * 0.1}>
-                <div className="flex items-center justify-center rounded-xl border border-gray-100 bg-white px-6 py-5 transition-all hover:border-blue-200 hover:shadow-md dark:border-gray-800 dark:bg-gray-900 dark:hover:border-blue-800">
+                <div className="flex items-center justify-center rounded-xl border border-gray-100 bg-white px-6 py-5 transition-all hover:border-[#1FB6A6]/30 hover:shadow-md dark:border-gray-800 dark:bg-gray-900">
                   <img
                     src={client.logo}
                     alt={client.name}
@@ -345,7 +345,7 @@ export default function Home() {
                     "24/7 Support",
                   ].map((item) => (
                     <div key={item} className="flex items-center gap-3">
-                      <CheckCircle className="h-5 w-5 flex-shrink-0 text-blue-600 dark:text-blue-400" />
+                      <CheckCircle className="h-5 w-5 flex-shrink-0 text-[#1FB6A6]" />
                       <span className="font-medium text-gray-700 dark:text-gray-300">
                         {item}
                       </span>
@@ -357,7 +357,7 @@ export default function Home() {
               <AnimateIn delay={0.4} direction="left">
                 <Link
                   href="/about"
-                  className="mt-10 inline-flex items-center gap-2 text-sm font-semibold text-blue-600 transition-colors hover:text-blue-700 dark:text-blue-400 dark:hover:text-blue-300"
+                  className="mt-10 inline-flex items-center gap-2 text-sm font-semibold text-[#1FB6A6] transition-colors hover:text-[#189E92]"
                 >
                   Learn More About Us
                   <ArrowRight className="h-4 w-4" />
@@ -368,7 +368,7 @@ export default function Home() {
             {/* Right: Visual */}
             <AnimateIn direction="right" delay={0.2}>
               <div className="relative">
-                <div className="aspect-square rounded-3xl bg-gradient-to-br from-blue-600 via-blue-500 to-indigo-600 shadow-2xl shadow-blue-500/20" />
+                <div className="aspect-square rounded-3xl bg-gradient-to-br from-[#1FB6A6] via-[#189E92] to-[#1B1F4B] shadow-2xl shadow-[#1FB6A6]/20" />
                 <div className="absolute -bottom-6 -left-6 rounded-2xl bg-white p-6 shadow-xl dark:bg-gray-900">
                   <p className="text-3xl font-bold text-gray-900 dark:text-white">
                     10+
@@ -415,7 +415,7 @@ export default function Home() {
       </section>
 
       {/* Stats Section */}
-      <section className="bg-[#0B1220] py-20">
+      <section className="bg-[#1B1F4B] py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 gap-12 sm:grid-cols-3 sm:gap-8">
             <StatsCounter end={14} label="Countries Worldwide" suffix="+" />
@@ -488,7 +488,7 @@ export default function Home() {
             <div className="mt-12 text-center">
               <Link
                 href="/portfolio"
-                className="inline-flex items-center gap-2 rounded-full border-2 border-gray-200 px-8 py-3.5 text-sm font-semibold text-gray-700 transition-all hover:border-blue-600 hover:text-blue-600 dark:border-gray-700 dark:text-gray-300 dark:hover:border-blue-400 dark:hover:text-blue-400"
+                className="inline-flex items-center gap-2 rounded-full border-2 border-gray-200 px-8 py-3.5 text-sm font-semibold text-gray-700 transition-all hover:border-[#1FB6A6] hover:text-[#1FB6A6] dark:border-gray-700 dark:text-gray-300"
               >
                 View All Projects
                 <ArrowRight className="h-4 w-4" />

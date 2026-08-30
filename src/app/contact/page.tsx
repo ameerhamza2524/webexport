@@ -137,7 +137,7 @@ export default function ContactPage() {
                       type="text"
                       value={form.name}
                       onChange={handleChange}
-                      className="w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-gray-900 transition-colors focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20 dark:border-gray-700 dark:bg-gray-800 dark:text-white"
+                      className="w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-gray-900 transition-colors focus:border-[#1FB6A6] focus:outline-none focus:ring-2 focus:ring-[#1FB6A6]/20 dark:border-gray-700 dark:bg-gray-800 dark:text-white"
                       placeholder="John Doe"
                     />
                     {errors.name && <p className="mt-1 text-sm text-red-500">{errors.name}</p>}
@@ -154,7 +154,7 @@ export default function ContactPage() {
                         type="email"
                         value={form.email}
                         onChange={handleChange}
-                        className="w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-gray-900 transition-colors focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20 dark:border-gray-700 dark:bg-gray-800 dark:text-white"
+                        className="w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-gray-900 transition-colors focus:border-[#1FB6A6] focus:outline-none focus:ring-2 focus:ring-[#1FB6A6]/20 dark:border-gray-700 dark:bg-gray-800 dark:text-white"
                         placeholder="john@example.com"
                       />
                       {errors.email && <p className="mt-1 text-sm text-red-500">{errors.email}</p>}
@@ -169,7 +169,7 @@ export default function ContactPage() {
                         type="tel"
                         value={form.phone}
                         onChange={handleChange}
-                        className="w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-gray-900 transition-colors focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20 dark:border-gray-700 dark:bg-gray-800 dark:text-white"
+                        className="w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-gray-900 transition-colors focus:border-[#1FB6A6] focus:outline-none focus:ring-2 focus:ring-[#1FB6A6]/20 dark:border-gray-700 dark:bg-gray-800 dark:text-white"
                         placeholder="+92-317-298-8586"
                       />
                       {errors.phone && <p className="mt-1 text-sm text-red-500">{errors.phone}</p>}
@@ -185,7 +185,7 @@ export default function ContactPage() {
                       name="service"
                       value={form.service}
                       onChange={handleChange}
-                      className="w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-gray-900 transition-colors focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20 dark:border-gray-700 dark:bg-gray-800 dark:text-white"
+                      className="w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-gray-900 transition-colors focus:border-[#1FB6A6] focus:outline-none focus:ring-2 focus:ring-[#1FB6A6]/20 dark:border-gray-700 dark:bg-gray-800 dark:text-white"
                     >
                       <option value="">Select a service</option>
                       {services.map((s) => (
@@ -205,7 +205,7 @@ export default function ContactPage() {
                       rows={5}
                       value={form.message}
                       onChange={handleChange}
-                      className="w-full resize-none rounded-lg border border-gray-300 bg-white px-4 py-3 text-gray-900 transition-colors focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20 dark:border-gray-700 dark:bg-gray-800 dark:text-white"
+                      className="w-full resize-none rounded-lg border border-gray-300 bg-white px-4 py-3 text-gray-900 transition-colors focus:border-[#1FB6A6] focus:outline-none focus:ring-2 focus:ring-[#1FB6A6]/20 dark:border-gray-700 dark:bg-gray-800 dark:text-white"
                       placeholder="Tell us about your project..."
                     />
                     {errors.message && <p className="mt-1 text-sm text-red-500">{errors.message}</p>}
@@ -213,7 +213,7 @@ export default function ContactPage() {
 
                   <button
                     type="submit"
-                    className="flex w-full items-center justify-center gap-2 rounded-lg bg-gradient-to-r from-blue-600 to-indigo-600 px-6 py-3.5 text-sm font-semibold text-white transition-all hover:from-blue-700 hover:to-indigo-700 hover:shadow-lg"
+                    className="flex w-full items-center justify-center gap-2 rounded-lg bg-gradient-to-r from-[#1FB6A6] to-[#189E92] px-6 py-3.5 text-sm font-semibold text-white transition-all hover:from-[#189E92] hover:to-[#189E92] hover:shadow-lg"
                   >
                     <Send className="h-4 w-4" />
                     Send Message
@@ -227,15 +227,15 @@ export default function ContactPage() {
                 {contactInfo.map((item) => (
                   <div
                     key={item.label}
-                    className="flex items-start gap-4 rounded-xl border border-gray-200 bg-white p-5 transition-colors hover:border-blue-200 hover:shadow-sm dark:border-gray-800 dark:bg-gray-900 dark:hover:border-blue-800"
+                    className="flex items-start gap-4 rounded-xl border border-gray-200 bg-white p-5 transition-colors hover:border-[#1FB6A6]/30 hover:shadow-sm dark:border-gray-800 dark:bg-gray-900 dark:hover:border-[#1FB6A6]/40"
                   >
-                    <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-blue-100 dark:bg-blue-900/30">
-                      <item.icon className="h-5 w-5 text-blue-600 dark:text-blue-400" />
+                    <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-[#F4F5F7] dark:bg-[#1FB6A6]/30">
+                      <item.icon className="h-5 w-5 text-[#1FB6A6] dark:text-[#1FB6A6]" />
                     </div>
                     <div>
                       <p className="text-sm font-medium text-gray-500 dark:text-gray-400">{item.label}</p>
                       {item.href ? (
-                        <a href={item.href} className="mt-0.5 block text-gray-900 transition-colors hover:text-blue-600 dark:text-white dark:hover:text-blue-400">
+                        <a href={item.href} className="mt-0.5 block text-gray-900 transition-colors hover:text-[#1FB6A6] dark:text-white dark:hover:text-[#1FB6A6]">
                           {item.value}
                         </a>
                       ) : (
@@ -253,7 +253,7 @@ export default function ContactPage() {
       <section className="pb-16 md:pb-24">
         <div className="container mx-auto px-4">
           <AnimateIn>
-              <div className="h-80 w-full overflow-hidden rounded-2xl bg-gradient-to-br from-blue-500/20 via-indigo-500/20 to-blue-500/20 dark:from-blue-500/10 dark:via-indigo-500/10 dark:to-blue-500/10">
+              <div className="h-80 w-full overflow-hidden rounded-2xl bg-gradient-to-br from-[#1FB6A6]/20 via-[#189E92]/20 to-[#1FB6A6]/20 dark:from-[#1FB6A6]/10 dark:via-[#189E92]/10 dark:to-[#1FB6A6]/10">
               <div className="flex h-full items-center justify-center">
                 <p className="text-lg font-medium text-gray-400 dark:text-gray-600">
                   Interactive Map Coming Soon
@@ -282,7 +282,7 @@ export default function ContactPage() {
                     href={platform.href}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="rounded-lg border border-gray-200 px-4 py-2 text-sm font-medium text-gray-600 transition-colors hover:border-blue-500 hover:text-blue-600 dark:border-gray-700 dark:text-gray-400 dark:hover:border-blue-500 dark:hover:text-blue-400"
+                    className="rounded-lg border border-gray-200 px-4 py-2 text-sm font-medium text-gray-600 transition-colors hover:border-[#1FB6A6] hover:text-[#1FB6A6] dark:border-gray-700 dark:text-gray-400 dark:hover:border-[#1FB6A6] dark:hover:text-[#1FB6A6]"
                   >
                     {platform.name}
                   </a>

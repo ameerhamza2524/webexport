@@ -137,13 +137,13 @@ export default function PricingPage() {
                 <div
                   className={`relative flex flex-col rounded-3xl border p-8 transition-shadow duration-300 ${
                     tier.popular
-                      ? "border-blue-500/50 bg-gradient-to-b from-blue-50 to-white shadow-xl shadow-blue-500/10 dark:from-blue-950/30 dark:to-gray-900"
+                      ? "border-[#1FB6A6]/50 bg-gradient-to-b from-[#F4F5F7] to-white shadow-xl shadow-[#1FB6A6]/10 dark:from-[#1FB6A6]/30 dark:to-gray-900"
                       : "border-gray-200 bg-white shadow-lg hover:shadow-xl dark:border-gray-800 dark:bg-gray-900"
                   }`}
                 >
                   {tier.popular && (
                     <div className="absolute -top-4 left-1/2 -translate-x-1/2">
-                      <span className="inline-block rounded-full bg-gradient-to-r from-blue-600 to-indigo-600 px-4 py-1.5 text-xs font-semibold text-white shadow-lg">
+                      <span className="inline-block rounded-full bg-gradient-to-r from-[#1FB6A6] to-[#189E92] px-4 py-1.5 text-xs font-semibold text-white shadow-lg">
                         POPULAR
                       </span>
                     </div>
@@ -153,7 +153,7 @@ export default function PricingPage() {
                     <div
                       className={`mb-4 inline-flex h-12 w-12 items-center justify-center rounded-2xl ${
                         tier.popular
-                          ? "bg-blue-100 text-blue-600 dark:bg-blue-900/50 dark:text-blue-400"
+                          ? "bg-[#F4F5F7] text-[#1FB6A6] dark:bg-[#1FB6A6]/50 dark:text-[#1FB6A6]"
                           : "bg-gray-100 text-gray-600 dark:bg-gray-800 dark:text-gray-400"
                       }`}
                     >
@@ -182,7 +182,7 @@ export default function PricingPage() {
                         <Check
                           className={`mt-0.5 h-5 w-5 flex-shrink-0 ${
                             tier.popular
-                              ? "text-blue-600 dark:text-blue-400"
+                              ? "text-[#1FB6A6] dark:text-[#1FB6A6]"
                               : "text-green-500"
                           }`}
                         />
@@ -197,7 +197,7 @@ export default function PricingPage() {
                     href="/contact"
                     className={`flex w-full items-center justify-center gap-2 rounded-full px-6 py-3.5 text-sm font-semibold transition-all ${
                       tier.popular
-                        ? "bg-gradient-to-r from-blue-600 to-indigo-600 text-white shadow-lg shadow-blue-500/25 hover:shadow-xl hover:shadow-blue-500/30"
+                        ? "bg-gradient-to-r from-[#1FB6A6] to-[#189E92] text-white shadow-lg shadow-[#1FB6A6]/25 hover:shadow-xl hover:shadow-[#1FB6A6]/30"
                         : "border-2 border-gray-200 text-gray-900 hover:border-gray-900 hover:bg-gray-900 hover:text-white dark:border-gray-700 dark:text-white dark:hover:border-white dark:hover:bg-white dark:hover:text-gray-900"
                     }`}
                   >

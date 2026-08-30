@@ -13,12 +13,12 @@ interface PortfolioCardProps {
 }
 
 const gradients = [
-  "from-blue-500 to-indigo-600",
-  "from-emerald-500 to-teal-600",
-  "from-orange-500 to-red-600",
-  "from-blue-600 to-cyan-600",
-  "from-cyan-500 to-blue-600",
-  "from-blue-400 to-indigo-500",
+  "from-[#1FB6A6] to-[#189E92]",
+  "from-[#1B1F4B] to-[#252A5A]",
+  "from-[#2CC5B5] to-[#1FB6A6]",
+  "from-[#189E92] to-[#1B1F4B]",
+  "from-[#1FB6A6] to-[#1B1F4B]",
+  "from-[#252A5A] to-[#1FB6A6]",
 ];
 
 function getGradient(title: string) {

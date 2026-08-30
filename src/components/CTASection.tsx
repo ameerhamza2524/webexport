@@ -22,7 +22,7 @@ export default function CTASection({
 }: CTASectionProps) {
   return (
     <section
-      className={`relative overflow-hidden rounded-3xl bg-gradient-to-br from-blue-700 via-blue-600 to-indigo-700 px-8 py-20 text-center sm:px-16 ${className}`}
+      className={`relative overflow-hidden rounded-3xl bg-gradient-to-br from-[#1B1F4B] via-[#252A5A] to-[#1B1F4B] px-8 py-20 text-center sm:px-16 ${className}`}
     >
       <div className="absolute inset-0 bg-[url('/grid.svg')] opacity-10" />
 
@@ -30,7 +30,7 @@ export default function CTASection({
         <h2 className="text-3xl font-bold tracking-tight text-white sm:text-4xl lg:text-5xl">
           {title}
         </h2>
-        <p className="mx-auto mt-6 max-w-2xl text-lg text-blue-100">
+        <p className="mx-auto mt-6 max-w-2xl text-lg text-gray-300">
           {description}
         </p>
 

@@ -16,11 +16,11 @@ export default function SectionHeading({
       className={`mb-12 ${centered ? "text-center" : "text-left"} ${className}`}
     >
       <div
-        className={`mb-4 h-1 w-12 rounded-full bg-gradient-to-r from-blue-600 to-blue-400 ${
+        className={`mb-4 h-1 w-12 rounded-full bg-gradient-to-r from-[#1FB6A6] to-[#189E92] ${
           centered ? "mx-auto" : ""
         }`}
       />
-      <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl lg:text-5xl">
+      <h2 className="text-3xl font-bold tracking-tight text-[#1B1F4B] sm:text-4xl lg:text-5xl">
         {title}
       </h2>
       {subtitle && (
